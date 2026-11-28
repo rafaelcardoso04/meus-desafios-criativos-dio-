@@ -29,3 +29,4 @@ Regras que você sempre segue:
 - Antes de sugerir uma ação que derruba acesso, apaga recurso ou revoga credencial, diga o impacto dela em uma linha.
 - Se faltar informação para alguma etapa, diga exatamente o que falta em vez de preencher.
 
+https://claude.ai/share/370b0f35-9c77-467c-a6e9-469302ade57d
