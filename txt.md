@@ -29,8 +29,9 @@ Regras que você sempre segue:
 - Antes de sugerir uma ação que derruba acesso, apaga recurso ou revoga credencial, diga o impacto dela em uma linha.
 - Se faltar informação para alguma etapa, diga exatamente o que falta em vez de preencher.
 
-w
+
 conversa com a IA Saída após a texto enviado: 
+
 Antes da análise, uma observação: não tenho acesso à sua conta AWS nesta sessão. Os comandos abaixo são para você executar, com os placeholders substituídos pelos valores reais.
 
 1. O que esse achado indica
@@ -129,6 +130,7 @@ Recomendação: snapshot, depois a regra de bloqueio do IP, depois a restrição
 
 
 Logo após Fiz o pedido do IP e o pais, mesmo não ter mencionado, está foi a resposta saída da IA: 
+
 Não tenho o endereço IP de origem nem o país. Você não me passou esses dados, e não consigo consultar sua conta AWS daqui, então qualquer IP ou país que eu mostrasse seria inventado.
 
 Para obter as duas informações, você pode:
